@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Contact mostafahamdane67 by phone or email.">
+  <title>Contact | mostafahamdane67</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1020;
+      --surface: #121b31;
+      --surface-light: #17233c;
+      --text: #f3f6ff;
+      --muted: #a7b2cc;
+      --accent: #73a7ff;
+      --accent-light: #a9c8ff;
+      --border: rgba(180, 199, 236, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 78% 12%, rgba(47, 92, 178, 0.25), transparent 34rem),
+        var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a,
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent-light);
+      outline-offset: 4px;
+    }
+
+    .page {
+      width: min(1080px, calc(100% - 40px));
+      min-height: 100vh;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      min-height: 88px;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      color: var(--text);
+      font-size: 1rem;
+      font-weight: 750;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: color 160ms ease;
+    }
+
+    .back-link:hover {
+      color: var(--text);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      align-items: center;
+      gap: 64px;
+      min-height: calc(100vh - 88px);
+      padding: 70px 0;
+    }
+
+    .eyebrow {
+      margin-bottom: 18px;
+      color: var(--accent-light);
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 8vw, 5.8rem);
+      line-height: 0.95;
+      letter-spacing: -0.075em;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .intro {
+      max-width: 470px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-card {
+      display: flex;
+      min-height: 128px;
+      align-items: center;
+      gap: 18px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(18, 27, 49, 0.78);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12);
+      backdrop-filter: blur(12px);
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(169, 200, 255, 0.35);
+      background: rgba(23, 35, 60, 0.9);
+    }
+
+    .icon {
+      display: grid;
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      place-items: center;
+      border: 1px solid rgba(169, 200, 255, 0.18);
+      border-radius: 14px;
+      background: rgba(115, 167, 255, 0.09);
+      color: var(--accent-light);
+      font-size: 1.35rem;
+    }
+
+    .card-content {
+      min-width: 0;
+    }
+
+    .card-label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 750;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .contact-link {
+      color: var(--text);
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      font-weight: 700;
+      line-height: 1.45;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-link:hover {
+      color: var(--accent-light);
+    }
+
+    .phone-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .status::before {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #7ee0b0;
+      content: "";
+      box-shadow: 0 0 14px rgba(126, 224, 176, 0.55);
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(100% - 32px, 560px);
+      }
+
+      header {
+        min-height: 74px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+        align-content: start;
+        gap: 42px;
+        min-height: auto;
+        padding: 58px 0;
+      }
+
+      h1 {
+        font-size: clamp(3.2rem, 17vw, 5rem);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .back-link {
+        font-size: 0.84rem;
+      }
+
+      .contact-card {
+        align-items: flex-start;
+        padding: 18px;
+      }
+
+      .icon {
+        width: 46px;
+        height: 46px;
+        flex-basis: 46px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="brand" href="index.html" aria-label="Return to home">
+        mostafa<span>.</span>
+      </a>
+
+      <a class="back-link" href="index.html" aria-label="Back to home">
+        <span aria-hidden="true">←</span> Back to home
+      </a>
+    </header>
+
+    <main>
+      <section aria-labelledby="contact-title">
+        <p class="eyebrow">Let’s connect</p>
+        <h1 id="contact-title">Contact <span>me.</span></h1>
+        <p class="intro">
+          Have a question or a project in mind? Reach out by phone or email,
+          and I’ll get back to you as soon as possible.
+        </p>
+        <p class="status">Available for a friendly conversation</p>
+      </section>
+
+      <section class="contact-list" aria-label="Contact information">
+        <article class="contact-card">
+          <div class="icon" aria-hidden="true">☎</div>
+          <div class="card-content">
+            <span class="card-label">Phone</span>
+            <div class="phone-links">
+              <a class="contact-link" href="tel:+96152834352">52834352</a>
+              <a class="contact-link" href="tel:+96152972773">52972773</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="contact-card">
+          <div class="icon" aria-hidden="true">✉</div>
+          <div class="card-content">
+            <span class="card-label">Email</span>
+            <a class="contact-link" href="mailto:mostafahamdane67@gmail.com">
+              mostafahamdane67@gmail.com
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
